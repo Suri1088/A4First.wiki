@@ -16,8 +16,8 @@ Npm I -g angular-cli-ghpages
 4)	Run the following commands in the command window
  
 
-Suri1088  Github repository name
-A4First  App Name
+Suri1088 --> Github repository name
+A4First --> App Name
 
 
 
