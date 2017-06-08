@@ -11,7 +11,7 @@ ng build  / ng build - - prod
 2)	Install the github pages using the following command in the app folder
 Npm I -g angular-cli-ghpages
 3)	Create the Github repository and run the following commands as listed  in the github.
- ![Git Commands](C:\Users\KiranPriyanka\Desktop\GitCommands.png)
+![](C:\Users\KiranPriyanka\Desktop\GitCommands.png)
 
 4)	Run the following commands in the command window
  
